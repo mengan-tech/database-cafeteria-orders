@@ -1,0 +1,32 @@
+Table canteens {
+  canteen_id int [pk]
+  canteen_name varchar(50)
+}
+
+Table menu_items {
+  item_id int [pk]
+  item_name varchar(50)
+  price decimal(6,2)
+}
+
+Table canteen_stock {
+  item_id int
+  canteen_id int
+  stock_qty int
+  indexes {
+    (item_id, canteen_id) [pk]
+  }
+}
+
+Table orders {
+  order_id int [pk, increment]
+  canteen_id int
+  item_id int
+  student_code varchar(10)
+  quantity int
+  order_date date
+}
+
+Ref: canteen_stock.item_id > menu_items.item_id
+Ref: canteen_stock.canteen_id > canteens.canteen_id
+Ref: orders.(item_id, canteen_id) > canteen_stock.(item_id, canteen_id)

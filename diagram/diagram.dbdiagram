@@ -1,0 +1,91 @@
+{
+  "version": "4.0.0",
+  "darkMode": true,
+  "gridEnabling": false,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "canteens",
+        "schemaName": "public",
+        "x": 288,
+        "y": 328
+      },
+      {
+        "name": "menu_items",
+        "schemaName": "public",
+        "x": 248,
+        "y": 48
+      },
+      {
+        "name": "canteen_stock",
+        "schemaName": "public",
+        "x": 48,
+        "y": 280
+      },
+      {
+        "name": "orders",
+        "schemaName": "public",
+        "x": 232,
+        "y": 544
+      }
+    ],
+    "tableGroupCollapseStates": [],
+    "stickyNoteLayouts": [],
+    "referencePaths": [
+      {
+        "firstFieldNames": [
+          "item_id"
+        ],
+        "firstTableName": "canteen_stock",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "item_id"
+        ],
+        "secondTableName": "menu_items",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "canteen_id"
+        ],
+        "firstTableName": "canteen_stock",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "canteen_id"
+        ],
+        "secondTableName": "canteens",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "item_id",
+          "canteen_id"
+        ],
+        "firstTableName": "orders",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "item_id",
+          "canteen_id"
+        ],
+        "secondTableName": "canteen_stock",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      }
+    ],
+    "elementPositions": [],
+    "groupCollapseStates": [],
+    "linkPaths": []
+  },
+  "views": {}
+}
