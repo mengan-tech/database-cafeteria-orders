@@ -2,6 +2,7 @@
 -- ID: e20230596
 -- Group: I4-GIC-A
 
+-- Concept test: load balancing
 -- Make the list of databases.
 USE cafeteria_a03;
 DROP TABLE IF EXISTS db_endpoints;
